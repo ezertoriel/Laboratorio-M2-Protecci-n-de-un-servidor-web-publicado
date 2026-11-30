@@ -1,10 +1,9 @@
 # Practica-Final
 
-# Seg-Parcial-Redes
+# Seg-Redes
 
 ## Link del Video
 
-https://youtu.be/oxwDMqbJW1U
 
 ---
 
