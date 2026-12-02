@@ -48,6 +48,9 @@ En esta práctica de Laboratorio M2: Protección de un servidor web publicado, h
 ##  Publicación. Publique el servidor mediante una IP virtual (port forwarding) solo en el puerto del servicio web.
 <img width="1363" height="521" alt="image" src="https://github.com/user-attachments/assets/9e794a37-2ec4-4eae-899b-781ab2f3816b" />
 
+<img width="1366" height="723" alt="image" src="https://github.com/user-attachments/assets/3b469ee1-f99c-4de2-bd45-9784ee40b8d3" />
+
+
 
 ## WAF. Aplique un perfil WAF y demuestre el bloqueo de una inyección SQL y de un XSS.
 ---
