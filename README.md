@@ -19,7 +19,7 @@ En esta topología se implementó un Servidor Radius para autenticación del usu
 
 ---
 ## Topologia
-<img width="663" height="457" alt="image" src="https://github.com/user-attachments/assets/e0830fe6-a692-4516-b29c-55bc6e10720a" />
+<img width="354" height="397" alt="image" src="https://github.com/user-attachments/assets/533d782e-4213-41c2-be06-249b99e98c4b" />
 
 
 
