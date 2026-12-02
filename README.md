@@ -37,12 +37,12 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 ## Direccionamiento IP (basado en los ultimos digitos de mi matricula 0863)
 | Red | Equipo/Puerto | IP |
 | :--- | :---: | ---: |
-| VLAN10 | Router GIG0/0.10 | 10.8.63.1 |
-| VLAN20 | Router GIG0/0.20 | 10.8.64.1 |
-| LAN | Switch VLAN10 | 10.8.63.5 |
-| VLAN10 | Server Zabbix e1 | DHCP |
-| VLAN10 | Server NPS e0 | 10.8.63.10 |
-| VLAN20 | Usuario e0 | DHCP |
+| Publica | Router e0/0 | 200.8.63.1/30 |
+| Publica | Router e0/1 | 200.8.63.5/30 |
+| Publica | Atacante Linux e0| 200.8.63.6/30 |
+| Publica | Fortigate p1 | 200.8.63.2/24 |
+| Privada | Fortigate p2 | 172.8.63.1/24 |
+| Privada | Server e1 | 172.8.63.2/24 |
 
 
 ---
