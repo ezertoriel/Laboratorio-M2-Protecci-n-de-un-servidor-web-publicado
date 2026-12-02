@@ -78,8 +78,8 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 
 ### Anomalia Detectada.
 
-<img width="1366" height="722" alt="image" src="https://github.com/user-attachments/assets/2994fd72-43d4-420d-ab2b-25da252c17f1" />
 <img width="1366" height="722" alt="Logs DoS,SynFlood" src="https://github.com/user-attachments/assets/c52cc834-059c-402f-93e8-a16175f7d686" />
+<img width="1366" height="721" alt="Logs DoS,Port_Scan" src="https://github.com/user-attachments/assets/bbe09f29-e4f1-4e55-a688-c68cd4f10392" />
 
 
 
