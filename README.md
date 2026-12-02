@@ -86,5 +86,7 @@ En esta práctica de Laboratorio M2: Protección de un servidor web publicado, h
 ##  IPS y cuarentena. Cree un sensor IPS o una firma que detecte un ataque contra el servidor, lo bloquee y ponga al atacante en cuarentena.
 
 <img width="1365" height="677" alt="IPS Funcionado con logs" src="https://github.com/user-attachments/assets/d7424f78-b609-4181-b65e-0bc715564e7c" />
+<img width="1362" height="681" alt="image" src="https://github.com/user-attachments/assets/dd882349-03dc-42b6-8fc1-77113a73ed00" />
+
 
 
