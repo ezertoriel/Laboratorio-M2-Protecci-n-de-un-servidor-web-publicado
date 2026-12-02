@@ -51,11 +51,12 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 <img width="1363" height="521" alt="image" src="https://github.com/user-attachments/assets/9e794a37-2ec4-4eae-899b-781ab2f3816b" />
 
 
----
 ## WAF. Aplique un perfil WAF y demuestre el bloqueo de una inyección SQL y de un XSS.
+---
 Bloqueo de Inyección SQL
 <img width="678" height="667" alt="image" src="https://github.com/user-attachments/assets/a7e5deb5-d062-46cf-90ea-22fe6451a419" />
 <img width="1366" height="576" alt="image" src="https://github.com/user-attachments/assets/c92d52f1-bca8-4aa1-9e53-32ceedcf71c4" />
+---
 Bloqueo de XSS
 
 
