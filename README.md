@@ -1,17 +1,15 @@
-# Practica-Final
-
-# Seg-Redes
+# Practica-Final Seg-Redes
 
 ## Link del Video
+https://youtu.be/mV8vw16M2JE
 
-
----
 
 ## Propósito
 El propósito de esta práctica es poder comprobar la seguridad del firewall ante ataques externos teniendo un servidor vulnerable. Y cual sería la respuesta ante los incidentes.
 
-## Descripción de lo Implementado
 
+## Descripción de lo Implementado
+En esta práctica de Laboratorio M2: Protección de un servidor web publicado, he implementado protección contra ataques DoS, WAF para detectar inyecciones SQL y XSS, IPS con firmas que bloquean y ponen en cuarentena con periodo de tiempo al atacante indicando la dirección IP de origen, IP Virtual para proteger la identidad del servidor en la red e identificadores de mi matricula y nombre con el fin de demostrar quien realizo este laboratorio. 
 
 ## Diagrama Lógico
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/6cec87b5-1a5e-41a3-b062-dd4789ddd51c" />
