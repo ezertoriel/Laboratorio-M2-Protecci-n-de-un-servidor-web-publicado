@@ -67,4 +67,18 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 
 ---
 
+## Protección DoS. Configure una política DoS contra SYN flood y escaneo de puertos
+
+### Escaneo de Puerto y Syn Flood
+
+<img width="684" height="661" alt="image" src="https://github.com/user-attachments/assets/69249621-8d5b-4248-9494-49208bb919b0" />
+
+
+---
+
+### Anomalia Detectada.
+
+<img width="1361" height="626" alt="image" src="https://github.com/user-attachments/assets/853b7623-9370-4069-a23d-262ca9c73cea" />
+
+
 
