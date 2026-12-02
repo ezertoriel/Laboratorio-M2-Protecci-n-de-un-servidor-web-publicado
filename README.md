@@ -14,7 +14,7 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 
 
 ## Diagrama Lógico
-<img width="1413" height="736" alt="image" src="https://github.com/user-attachments/assets/695c948a-ab9f-4cd7-be62-665f71bc8643" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/6cec87b5-1a5e-41a3-b062-dd4789ddd51c" />
 
 
 ---
