@@ -8,29 +8,29 @@
 ---
 
 ## Propósito
-Tener servicio de SNMP en la red, un Router DHCP que este dando direcciones IP a los dispositivos, y un servicio Zabbix para monitorear los dispositivos (Router y Switch). Complementado con direccionamiento VLAN, y por Seguridad un Servidor Radius de NPS por Windows Server. Debido a estandares de Seguridad tambien se implementaron algunas configuraciones conforme al estandar CIS al equipo del Switch.
+El propósito de esta práctica es poder comprobar la seguridad del firewall ante ataques externos teniendo un servidor vulnerable. Y cual sería la respuesta ante los incidentes.
 
 ## Descripción de lo Implementado
-En esta topología se implementó un Servidor Radius para autenticación del usuario del Switch, un Servidor Zabbix con SMB con conexión de solo lectura en el Router, también implemente SSH entre el switch y el Router, un Script que ayudaba a implementar normas del CIS y por último hubo un Router DHCP con Router-on-Stick y dos vlan la VLAN10 de servidores y VLAN20 de Usuarios. 
+
 
 ## Diagrama Lógico
-<img width="1024" height="765" alt="image" src="https://github.com/user-attachments/assets/170d096a-36a9-41e7-8e3c-2a79c6806b81" />
+<img width="1413" height="736" alt="image" src="https://github.com/user-attachments/assets/695c948a-ab9f-4cd7-be62-665f71bc8643" />
 
 
 ---
 ## Topologia
-<img width="354" height="397" alt="image" src="https://github.com/user-attachments/assets/533d782e-4213-41c2-be06-249b99e98c4b" />
+<img width="326" height="386" alt="image" src="https://github.com/user-attachments/assets/15d3d1bd-eead-4de4-8205-7b2586ab9b47" />
 
 
 
 ---
 
 ## Dispositivos utilizados
-1. Router (DHCP)
-2. Switch
-3. Servidor (SNMP)
-4. Servidor (NPS)
-5. Usuario (Linux)
+1. Router (ISP)
+2. Fortigate
+3. Servidor (Web-Server)
+4. Atacante (Linux)
+
 
 ---
 
