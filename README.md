@@ -81,5 +81,7 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 <img width="1366" height="722" alt="Logs DoS,SynFlood" src="https://github.com/user-attachments/assets/c52cc834-059c-402f-93e8-a16175f7d686" />
 <img width="1366" height="721" alt="Logs DoS,Port_Scan" src="https://github.com/user-attachments/assets/bbe09f29-e4f1-4e55-a688-c68cd4f10392" />
 
+## Protección DoS. Configure una política DoS contra SYN flood y escaneo de puertos.
 
+<img width="1365" height="677" alt="image" src="https://github.com/user-attachments/assets/0740109f-430b-4d3a-967c-93526f820c76" />
 
