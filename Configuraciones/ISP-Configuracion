@@ -1,0 +1,16 @@
+enable
+configure terminal
+hostname ISP-Ezequiel
+ip name-server 8.8.8.8
+interface e0/0
+ip address 200.8.63.1 255.255.255.252
+no shutdown
+exit
+
+interface e0/1
+ip address 200.8.63.5 255.255.255.252
+no shutdown
+exit
+
+end
+write
