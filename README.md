@@ -58,7 +58,10 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 <img width="678" height="667" alt="image" src="https://github.com/user-attachments/assets/a7e5deb5-d062-46cf-90ea-22fe6451a419" />
 <img width="1366" height="576" alt="image" src="https://github.com/user-attachments/assets/c92d52f1-bca8-4aa1-9e53-32ceedcf71c4" />
 ---
-Bloqueo de XSS
+### Bloqueo de XSS
+
+<img width="1359" height="655" alt="image" src="https://github.com/user-attachments/assets/ac09b560-09f6-4ea9-a0a3-fb477f027806" />
+<img width="1364" height="683" alt="image" src="https://github.com/user-attachments/assets/bf36dc30-22e5-4244-9790-617fb98d3a13" />
 
 
 
