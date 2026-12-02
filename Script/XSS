@@ -1,1 +1,0 @@
-curl -v "http://200.8.63.2/vulnerabilities/xss_r/?name=<script>alert(1)</script>"
