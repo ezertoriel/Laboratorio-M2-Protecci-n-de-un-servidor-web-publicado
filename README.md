@@ -47,10 +47,10 @@ El propósito de esta práctica es poder comprobar la seguridad del firewall ant
 
 ---
 
-## Configure una comunidad SNMP de solo lectura en el router y demuestre que las lecturas
+##  Publicación. Publique el servidor mediante una IP virtual (port forwarding) solo en el puerto del servicio web.
+<img width="1363" height="521" alt="image" src="https://github.com/user-attachments/assets/9e794a37-2ec4-4eae-899b-781ab2f3816b" />
 
 
 ---
 
-## Muestra de Lectura del servidor Zabbix hacia el router y no Escritura
 
